@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>My custom site 🚀</title>
+
+     <style>
+        /* --- ТУТ ЖИВУТ НАШИ СТИЛИ ДЛЯ КРАСОТЫ --- */
+          body {
+          background-color: #f3e8ff; 
+          font-family: 'Segoe UI', sans-serif;
+     }
+          h1 {
+          text-align: center; 
+     }
+          h3 {
+          color: #4c1d95;    
+          font-size: 28px;   
+     }
+          button {
+          background-color: #ffd1dc;
+          color: #5c3a43; 
+          border: 2px solid #ffb3c6;
+          border-radius: 30px; 
+          padding: 15px 30px; /* Немного уменьшил, чтобы помещались */
+          font-weight: bold;
+          cursor: pointer;
+          margin: 5px; /* Добавил отступ МЕЖДУ кнопками, чтобы они не слипались */
+     }
+          button:hover {
+          background-color: #ffb3c6;
+     }
+     </style>
+</head>
+<body>
+
+     <h1>Hi from Uzbekistan! 🇺🇿</h1>
+
+     <div>
+          <h3>My player</h3>
+          <button>Назад</button>
+          <button>Пауза</button>
+          <button>Вперед</button>
+     </div>
+
+     <hr> <div>
+          <h3>Интерактивная зона ⚡</h3>
+
+          <button onclick="window.location.href='https://youtube.com'">Открыть YouTube 📺</button>
+
+          <audio id="laser" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+          <button onclick="document.getElementById('laser').play()">Выстрел лазером! 💥</button>
+
+          <br><br> <button onclick="document.getElementById('spyImage').style.display='block'">Показать шпиона 🕵️‍♂️</button>
+          <br><br>
+          <img id="spyImage" src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=300" style="display: none;" alt="Шпион обнаружен!">
+     </div>
+
+     </body>
+</html>
